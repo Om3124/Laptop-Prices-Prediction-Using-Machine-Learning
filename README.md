@@ -1,1 +1,4 @@
 # Laptop-Prices-Prediction-Using-Machine-Learning
+The objective of this project was to predict laptop prices based on their specifications, including brand, processor, RAM, storage, screen size, and GPU. The dataset was cleaned by handling duplicates and missing values, and categorical features were converted into numerical format using One-Hot Encoding. This preprocessing ensured that the data was suitable for machine learning models.
+
+After splitting the dataset into training and testing sets, a Linear Regression model was trained to predict laptop prices. The model was evaluated using Mean Squared Error (MSE) and R-squared (R²), along with visualizations of actual vs predicted values. The results provided a strong baseline, while also highlighting that advanced models like Random Forest or XGBoost could further enhance prediction accuracy.
